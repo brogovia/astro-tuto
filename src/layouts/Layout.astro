@@ -1,4 +1,6 @@
 ---
+import Navigation from '../components/Navigation.astro';
+import "../styles/global.css";
 const pageTitle = "Astro Basics";
 ---
 
@@ -13,9 +15,7 @@ const pageTitle = "Astro Basics";
     <title>{pageTitle}</title>
   </head>
   <body>
-    <a href="/">Home</a>
-    <a href="/about/">About</a>
-    <a href="/blog/">Blog</a>
+    <Navigation />
     <slot />
   </body>
 </html>
